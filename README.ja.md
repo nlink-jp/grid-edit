@@ -81,7 +81,7 @@ make package    # notarize + staple + リリース用 zip 作成
 
 ## ライセンス
 
-[MIT](LICENSE) © 2026 nlink-jp
+[MIT](LICENSE) © 2026 nlink-jp — サードパーティ帰属は [NOTICE.md](NOTICE.md) にあります。
 
 ドキュメントアーキテクチャと format detection は
 [TableTool](https://github.com/jakob/TableTool) (MIT, © Jakob Egger) に

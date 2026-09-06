@@ -86,7 +86,7 @@ make package    # notarize + staple + zip the release asset
 
 ## License
 
-[MIT](LICENSE) © 2026 nlink-jp
+[MIT](LICENSE) © 2026 nlink-jp — third-party attributions: [NOTICE.md](NOTICE.md).
 
 Document architecture and format detection inspired by
 [TableTool](https://github.com/jakob/TableTool) (MIT, © Jakob Egger).

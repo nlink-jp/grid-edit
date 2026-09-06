@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file.
 
+## [Unreleased]
+
+### Changed
+
+- **Third-party attributions moved from `LICENSE` to `NOTICE.md`.** The
+  appended notice defeated GitHub's licence-template match, so the repository
+  was reported as "Other" rather than MIT. `LICENSE` is now the plain MIT text
+  and the attributions live in `NOTICE.md`, following the convention already
+  used by markdown-viewer. Nothing about the licensing changed.
+
 ## [0.2.4] - 2026-08-03
 
 ### Fixed
