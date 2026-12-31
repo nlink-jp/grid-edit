@@ -9,6 +9,9 @@ All notable changes to this project will be documented in this file.
 - The release zip no longer carries AppleDouble (`._*`) entries: the app is
   zipped with `ditto --norsrc --noextattr`, so its signature survives unpacking
   with `unzip`. `make verify-release` refuses a zip that carries them.
+- Release archives no longer contain the absolute paths of the machine that built
+  them (`strip -S` before signing), and `make verify-release` refuses an
+  archive that does.
 
 ### Changed
 
